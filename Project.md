@@ -1,1 +1,2 @@
 The people who helped with this project with Kael and Tanner. We built a google slide showing what we are wanting to do on our project. We are to do a nonprofit organization that helps with refitting houses. Refitting houses is just rebuilding so that anybody that is handicapped and lives in the house can get around their home better and wouldn't have to have any help from anybody. 
+We did run into some problems with finding pricing we did end up finding most of the pricing. We also had some problems uploading the video as well, but we managed. 
